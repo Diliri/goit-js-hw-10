@@ -1,0 +1,80 @@
+.snackbar-container {
+  padding: 20px;
+  font-family: sans-serif;
+  max-width: 360px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.form label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 40px;
+}
+
+.form input[type="number"] {
+  padding: 8px;
+  font-size: 40px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  outline: none;
+}
+
+fieldset {
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  padding: 12px;
+  display: flex;
+  gap: 16px;
+}
+
+fieldset legend {
+  padding: 0 8px;
+  font-size: 40px;
+}
+
+fieldset label {
+  flex-direction: row;
+  align-items: center;
+  cursor: pointer;
+}
+
+button[type="submit"] {
+  padding: 10px;
+  font-size: 40px;
+  background-color: #4e75ff;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+button[type="submit"]:hover {
+  background-color: #3b61e0;
+}
+
+/* Знаходимо радіокнопки всередині нашого fieldset */
+fieldset input[type="radio"] {
+  /* Збільшуємо кнопку у 1.5 рази від початкового розміру */
+  transform: scale(1.5);
+  
+  /* Додаємо трохи відступу праворуч, щоб кружечок не липнув до тексту */
+  margin-right: 8px;
+  
+  /* Змінюємо курсор при наведенні */
+  cursor: pointer;
+}
+
+/* Щоб текст поруч теж гарно вирівнювався по центру */
+fieldset label {
+  display: flex;
+  align-items: center;
+  font-size: 16px; /* можна теж трохи збільшити текст */
+  cursor: pointer;
+}
